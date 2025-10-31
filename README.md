@@ -2,6 +2,7 @@
 ## About This Project
 
 this is simple and usefull Authentication project With JWT!
+and simple welcome to new user with : Event,Listener,Queue
 
 ## Start:
 
